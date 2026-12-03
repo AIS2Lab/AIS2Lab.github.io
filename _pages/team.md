@@ -26,7 +26,7 @@ profiles:
     content: about_jingyi.md
     image_circular: false
     more_info: >
-      <p>Incoming Postdoc Researcher</p>
+      <p>Postdoc Researcher</p>
   - align: left
     image: pic_yufan.png
     content: about_yufan.md
