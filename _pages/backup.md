@@ -1,5 +1,7 @@
 ---
 layout: page
+sitemap: false
+noindex: true
 title: Backup 
 permalink: /backup/
 description: A growing collection of your cool projects.

@@ -1,5 +1,7 @@
 ---
 layout: page
+sitemap: false
+noindex: true
 title: Projects
 nav: true
 nav_order: 8
