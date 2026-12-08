@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://AIS2Lab.github.io/sitemap.xml
+Sitemap: https://ais2lab.github.io/sitemap.xml
