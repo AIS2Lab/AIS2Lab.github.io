@@ -19,11 +19,11 @@ nav_order: 7
 
 8. <strong>PI</strong>. SDF Academic Research Award [2025 Q3](https://research.stellar.org/research-grants/grantees) [Initially awarded in the 2025 Q1 round, withdrawn due to leaving HKUST, then re-applied and re-awarded in 2025 Q3].
 
-7. <strong>PI</strong>. Lingnan Innovation and Impact Fund [2026](https://scholars.ln.edu.hk/en/projects/a-unified-platform-for-benchmarking-the-security-of-ai-agents-acr/).
+7. <strong>PI</strong>. Lingnan Innovation and Impact Fund [2026-28](https://scholars.ln.edu.hk/en/projects/a-unified-platform-for-benchmarking-the-security-of-ai-agents-acr/).
 
 6. <strong>PI</strong>. Lingnan Start-up Grant [2025](https://scholars.ln.edu.hk/en/projects/understanding-and-testing-the-security-of-large-language-model-co/).
 
-5. <strong>PI</strong>. Lingnan Direct Grant [2025](https://scholars.ln.edu.hk/en/projects/evolving-llms-for-whole-cycle-smart-contract-vulnerability-analys/).
+5. <strong>PI</strong>. Lingnan Direct Grant [2025](https://scholars.ln.edu.hk/en/projects/evolving-llms-for-whole-cycle-smart-contract-vulnerability-analys/), 2026.
 
 4. <strong>PI</strong>. Lingnan Faculty Research Grant [2025-1st](https://scholars.ln.edu.hk/en/projects/combining-rigorous-static-analysis-and-flexible-llm-analysis-for-/), 2025-2nd. [two per year]
 
