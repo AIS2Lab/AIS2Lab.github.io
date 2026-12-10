@@ -69,7 +69,12 @@ ninja.data = [{
             },},{id: "news-our-lab-page-goes-online-sparkles-sparkles",
           title: 'Our lab page goes online! :sparkles: :sparkles:',
           description: "",
-          section: "News",},{
+          section: "News",},{id: "news-prof-daoyuan-wu-to-direct-lingnan-39-s-doctor-of-industrial-innovation-studies-programme",
+          title: 'Prof. Daoyuan Wu to direct Lingnan&amp;#39;s Doctor of Industrial Innovation Studies programme',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/news_261207/";
+            },},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
