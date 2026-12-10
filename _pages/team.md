@@ -14,7 +14,7 @@ profiles:
     content: about_daoyuan.md
     image_circular: false # crops the image to make it circular
     more_info: >
-      <p>PI of AIS2Lab</p>
+      <p>Director of AIS2Lab and DIIS</p>
   - align: left
     image: pic_cuifeng.jpeg
     content: about_cuifeng.md
