@@ -10,7 +10,7 @@ profiles:
   # if you want to include more than one profile, just replicate the following block
   # and create one content file for each profile inside _pages/
   - align: left
-    image: pic_daoyuan.jpg
+    image: pic_daoyuan.jpeg
     content: about_daoyuan.md
     image_circular: false # crops the image to make it circular
     more_info: >
@@ -24,6 +24,12 @@ profiles:
   - align: left
     image: pic_jingyi.jpg
     content: about_jingyi.md
+    image_circular: false
+    more_info: >
+      <p>Postdoc Researcher</p>
+  - align: left
+    image: pic_xuelei.png
+    content: about_xuelei.md
     image_circular: false
     more_info: >
       <p>Postdoc Researcher</p>
