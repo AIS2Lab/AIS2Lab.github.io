@@ -40,7 +40,7 @@ Specifically, our research focuses on the following key areas:
 
 <strong>Novel Program Analysis and Mobile Security:</strong> Novel Program Analysis & Fuzzing; LLM for Mobile; AI Infra Security.
 
-<strong>AI/LLM for Health(care) and Medical Research:</strong> a few members of our team are actively exploring this direction.
+<strong>AI/LLM for Health(care) and Medical Research:</strong> several members of our team are actively exploring this direction.
 
 Through close collaboration with experts from diverse disciplines, AIS2Lab aims to build secure and responsible AI systems that benefit both technology and society.
 To realize this vision, we are always seeking <strong>self-motivated</strong> and persistent students (PhD/Postdoc/Interns; not hiring RAs) with backgrounds or strong interests in AI/LLMs, blockchain, GPU, programming languages, fuzzing, and AI4Health to join AIS2Lab. We value [persistence](https://www.cse.cuhk.edu.hk/~cslui/potential_students.html) and a commitment to research excellence.
