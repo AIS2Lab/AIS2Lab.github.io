@@ -46,7 +46,7 @@ ninja.data = [{
           },
         },{id: "nav-funding",
           title: "Funding",
-          description: "",
+          description: "Research grants, funding programmes and awards involving Prof. Daoyuan Wu and AIS2 Lab.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/funding/";
@@ -58,20 +58,20 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/llm4sec/";
               },
-            },{id: "news-pi-joined-lingnan-university-as-a-tenure-track-assistant-professor",
-          title: 'PI joined Lingnan University as a tenure-track Assistant Professor.',
+            },{id: "news-prof-daoyuan-wu-joined-lingnan-university-s-school-of-data-science-as-a-tenure-track-assistant-professor",
+          title: 'Prof. Daoyuan Wu joined Lingnan University’s School of Data Science as a tenure-track...',
           description: "",
           section: "News",},{id: "news-four-papers-accepted-by-ieee-acm-ase-2025",
           title: 'Four papers accepted by IEEE/ACM ASE 2025.',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/news_250926/";
-            },},{id: "news-our-lab-page-goes-online-sparkles-sparkles",
-          title: 'Our lab page goes online! :sparkles: :sparkles:',
-          description: "",
+            },},{id: "news-the-ais2-lab-website-is-live-meet-our-team-and-explore-our-publications-sparkles-sparkles",
+          title: 'The AIS2 Lab website is live! Meet our team and explore our publications....',
+          description: "Meet the AIS2 Lab team at Lingnan University and explore our research publications on the new lab website.",
           section: "News",},{id: "news-prof-daoyuan-wu-to-direct-lingnan-39-s-doctor-of-industrial-innovation-studies-programme",
           title: 'Prof. Daoyuan Wu to direct Lingnan&amp;#39;s Doctor of Industrial Innovation Studies programme',
-          description: "",
+          description: "Prof. Daoyuan Wu of AIS2 Lab is Programme Director of Lingnan University&#39;s Doctor of Industrial Innovation Studies (DIIS) programme.",
           section: "News",handler: () => {
               window.location.href = "/news/news_261207/";
             },},{
