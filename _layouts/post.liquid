@@ -15,15 +15,24 @@ layout: default
 
 <div class="post">
   <header class="post-header">
-    <h1 class="post-title">{{ page.title }}</h1>
+    <h1 class="post-title">{{ page.title | escape }}</h1>
     <p class="post-meta">
-      Created on {{ page.date | date: '%B %d, %Y' }}
-      {% if page.author %}by {{ page.author }}{% endif %}
-      {% if page.last_updated %}, last updated on {{ page.last_updated | date: '%B %d, %Y' }}{% endif %}
+      Published on <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %d, %Y' }}</time>
+      {% if page.collection == 'news' %}
+        by {{ page.author | default: site.author | escape }}
+      {% elsif page.author %}
+        by {{ page.author | escape }}
+      {% endif %}
+      {% assign updated = page.last_modified_at | default: page.last_updated %}
+      {% if updated %}
+        · Updated on <time datetime="{{ updated | date_to_xmlschema }}">{{ updated | date: '%B %d, %Y' }}</time>
+      {% endif %}
       {% if page.meta %}• {{ page.meta }}{% endif %}
     </p>
     <p class="post-tags">
-      {% if url_beginning == '/blog/' %}
+      {% if page.collection == 'news' %}
+        <a href="{{ '/news/' | relative_url }}">All news</a>
+      {% elsif url_beginning == '/blog/' %}
         <a href="{{ year | prepend: '/blog/' | relative_url }}"> <i class="fa-solid fa-calendar fa-sm"></i> {{ year }} </a>
       {% else %}
         <i class="fa-solid fa-calendar fa-sm"></i> {{ year }}

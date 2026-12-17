@@ -8,7 +8,7 @@
       {% endif %}
     >
       <table class="table table-sm table-borderless">
-        {% assign news = site.news | reverse %}
+        {% assign news = site.news | sort: 'date' | reverse %}
         {% if include.limit and page.announcements.limit %}
           {% assign news_limit = page.announcements.limit %}
         {% else %}
@@ -16,12 +16,22 @@
         {% endif %}
         {% for item in news limit: news_limit %}
           <tr>
-            <th scope="row" style="width: 20%">{{ item.date | date: '%b %d, %Y' }}</th>
+            <th scope="row" style="width: 20%">
+              {% capture date_label %}<time datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: '%b %d, %Y' }}</time>{% endcapture %}
+              {% if item.inline %}
+                <a href="{{ item.url | relative_url }}" title="{{ item.title | escape }}">{{ date_label }}</a>
+              {% else %}
+                {{ date_label }}
+              {% endif %}
+            </th>
             <td>
               {% if item.inline %}
                 {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
               {% else %}
-                <a class="news-title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
+                <a class="news-title" href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>
+                {% unless include.limit %}
+                  <div>{{ item.description | default: item.excerpt | strip_html | normalize_whitespace | truncate: 180 }}</div>
+                {% endunless %}
               {% endif %}
             </td>
           </tr>

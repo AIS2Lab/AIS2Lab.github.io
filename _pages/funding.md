@@ -2,6 +2,7 @@
 layout: page
 permalink: /funding/
 title: Funding
+description: Research grants, funding programmes and awards involving Prof. Daoyuan Wu and AIS2 Lab.
 nav: true
 nav_order: 7 
 ---
@@ -65,7 +66,7 @@ nav_order: 7
 
 
 ---
-# Award
+## Awards
 
 Stellar SDF Academic Research Award, 2025.
 
@@ -85,6 +86,6 @@ The official acknowledgement letter from the Hong Kong Jockey Club for a serious
 
 
 ---
-# CVEs
+## CVEs
 
 To be listed.
