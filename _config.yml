@@ -18,7 +18,7 @@ description: >-
 keywords: Research Lab, AI Safety, LLM Security, Blockchain Security, Web3 Security, GPU Security, Medical Security # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 timezone: Asia/Hong_Kong
-icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: lu_favicon.png
 
 url: https://ais2lab.github.io # the base hostname & protocol for your site
 baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
