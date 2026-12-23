@@ -37,6 +37,8 @@ nav_order: 7
 
 > Open Fund
 
+4. <strong>PI</strong>. SKL-Crypto KFYB2606. Hosted by my collaborator, Prof. [Peng Tang](https://faculty.sdu.edu.cn/tangpeng/zh_CN/index.htm), at SDU.
+
 3. <strong>PI</strong>. SKLBDS A2618. Hosted by my collaborator, Prof. [Zhiyuan Wan](https://zhiyuan-wan.github.io/), at ZJU.
 
 2. <strong>PI</strong>. SKLICT ICT2026B32. Hosted by my collaborator, Prof. [Jingyi Wang](https://wang-jingyi.github.io/), at ZJU. 
