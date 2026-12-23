@@ -24,7 +24,7 @@ nav_order: 7
 
 6. <strong>PI</strong>. Lingnan Start-up Grant [2025](https://scholars.ln.edu.hk/en/projects/understanding-and-testing-the-security-of-large-language-model-co/).
 
-5. <strong>PI</strong>. Lingnan Direct Grant [2025](https://scholars.ln.edu.hk/en/projects/evolving-llms-for-whole-cycle-smart-contract-vulnerability-analys/), 2026.
+5. <strong>PI</strong>. Lingnan Direct Grant [2025](https://scholars.ln.edu.hk/en/projects/evolving-llms-for-whole-cycle-smart-contract-vulnerability-analys/), [2026](https://scholars.ln.edu.hk/en/projects/systematic-synthesis-of-executable-smart-contract-vulnerability-d/).
 
 4. <strong>PI</strong>. Lingnan Faculty Research Grant [2025-1st](https://scholars.ln.edu.hk/en/projects/combining-rigorous-static-analysis-and-flexible-llm-analysis-for-/), 2025-2nd. [two per year]
 
